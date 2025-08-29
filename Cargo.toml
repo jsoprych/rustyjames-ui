@@ -1,0 +1,20 @@
+[package]
+name = "rustyjames-ui"
+version = "0.1.0"
+edition = "2021"
+description = "A Rust GUI library for MDI/SDI applications with a Windows 95 aesthetic, built on egui/eframe"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/yourusername/rustyjames-ui"
+keywords = ["gui", "mdi", "sdi", "rust", "egui"]
+categories = ["gui"]
+
+[lib]
+name = "rustyjames_ui"
+path = "src/lib.rs"
+
+[dependencies]
+eframe = { version = "0.28.1", features = ["serde"] }
+egui = { version = "0.28.1", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"

@@ -1,0 +1,33 @@
+{
+  "Submenu": {
+    "label": "Root",
+    "items": [
+      {
+        "Submenu": {
+          "label": "File",
+          "items": [
+            { "Item": { "command": "NewWindow", "label": "New Window", "shortcut": "Ctrl+N" } },
+            { "Item": { "command": "Exit", "label": "Exit", "shortcut": "Ctrl+Q" } }
+          ]
+        }
+      },
+      {
+        "Submenu": {
+          "label": "Window",
+          "items": [
+            { "Item": { "command": "Cascade", "label": "Cascade", "shortcut": null } },
+            { "Item": { "command": "Tile", "label": "Tile", "shortcut": null } }
+          ]
+        }
+      },
+      {
+        "Submenu": {
+          "label": "Help",
+          "items": [
+            { "Item": { "command": "About", "label": "About This App", "shortcut": null } }
+          ]
+        }
+      }
+    ]
+  }
+}
